@@ -1,5 +1,10 @@
 # Car image API examples
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vehicleimagery/car-image-api-examples/main/docs/banner-dark.webp">
+  <img src="https://raw.githubusercontent.com/vehicleimagery/car-image-api-examples/main/docs/banner-light.webp" alt="A code change that removes &quot;TODO: car image&quot; and adds the image of a Kia EV9" width="1000">
+</picture>
+
 [![Tests](https://github.com/vehicleimagery/car-image-api-examples/actions/workflows/test.yml/badge.svg)](https://github.com/vehicleimagery/car-image-api-examples/actions/workflows/test.yml)
 
 Get the image of a specific car from the [Vehicle Imagery](https://vehicleimagery.com) API. The same small program in eight languages, plus two recipes you can copy into a project.

@@ -92,7 +92,9 @@ node test/recipes.mjs
 
 ## More ways to connect
 
-[TypeScript SDK](https://github.com/vehicleimagery/vehicleimagery-sdk) · [MCP server](https://github.com/vehicleimagery/vehicleimagery-mcp) · [n8n](https://github.com/vehicleimagery/n8n-nodes-vehicleimagery) · [Node-RED](https://github.com/vehicleimagery/node-red-vehicleimagery) · [Strapi](https://github.com/vehicleimagery/strapi-plugin-vehicleimagery) · [Postman](https://www.postman.com/vehicleimagery) · [OpenAPI](https://api.vehicleimagery.com/api/openapi.json)
+Client libraries: [TypeScript](https://github.com/vehicleimagery/vehicleimagery-sdk) · [Python](https://github.com/vehicleimagery/vehicleimagery-python) · [PHP](https://github.com/vehicleimagery/vehicleimagery-php) · [Go](https://github.com/vehicleimagery/vehicleimagery-go)
+
+Tools: [MCP server](https://github.com/vehicleimagery/vehicleimagery-mcp) · [n8n](https://github.com/vehicleimagery/n8n-nodes-vehicleimagery) · [Node-RED](https://github.com/vehicleimagery/node-red-vehicleimagery) · [Strapi](https://github.com/vehicleimagery/strapi-plugin-vehicleimagery) · [Dify](https://marketplace.dify.ai/plugins/vehicleimagery/vehicleimagery) · [Postman](https://www.postman.com/vehicleimagery) · [OpenAPI](https://api.vehicleimagery.com/api/openapi.json)
 
 Missing your language? [Open an issue](https://github.com/vehicleimagery/car-image-api-examples/issues).
 
